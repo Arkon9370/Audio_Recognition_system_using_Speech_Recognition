@@ -10,7 +10,7 @@
 
 ---
 
-## 📄 Overview
+## Overview
 
 This project is a Python-based **audio transcription system** built inside a Jupyter Notebook. It accepts any audio file as input, converts it to the required WAV format using **ffmpeg**, and then transcribes the spoken content to text using **Google's Speech Recognition API** via the `SpeechRecognition` library.
 
@@ -18,7 +18,7 @@ Rather than returning a single deterministic result, the pipeline handles errors
 
 ---
 
-## ⚙️ How It Works
+## How It Works
 
 ```
 User provides audio file path
@@ -35,7 +35,7 @@ Transcribed text printed as output
 
 ---
 
-## ✨ Features
+## Features
 
 - **Multi-format support** — Accepts any audio format (MP3, MP4, WAV, OGG, etc.) and converts to WAV via ffmpeg before processing
 - **Google Speech Recognition** — Leverages Google's cloud-based engine for accurate, language-aware transcription
@@ -45,7 +45,7 @@ Transcribed text printed as output
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Tool / Library | Version | Purpose |
 |---|---|---|
@@ -59,7 +59,7 @@ Transcribed text printed as output
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Option 1 — Run on Google Colab (Recommended)
 
@@ -95,7 +95,7 @@ jupyter notebook code.ipynb
 
 ---
 
-## 💻 Code Overview
+## Code Overview
 
 ```python
 import speech_recognition as sr
@@ -122,7 +122,7 @@ print(f"Final Transcription (Audio): {speech_to_text(audio_file)}")
 
 ---
 
-## 🧪 Example
+## Example
 
 **Input:**
 ```
@@ -137,7 +137,7 @@ and it's quite difficult to find a man talking to himself with audio also
 
 ---
 
-## ⚠️ Error Handling
+## Error Handling
 
 | Scenario | Output |
 |---|---|
@@ -147,17 +147,17 @@ and it's quite difficult to find a man talking to himself with audio also
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
-📦 Audio_Recognition_system_using_Speech_Recognition
-├── 📓 code.ipynb      # Main notebook — installation + transcription pipeline
-└── 📄 README.md
+Audio_Recognition_system_using_Speech_Recognition
+├── code.ipynb      # Main notebook — installation + transcription pipeline
+└── README.md
 ```
 
 ---
 
-## 🔮 Possible Improvements
+## Possible Improvements
 
 - Add support for **long audio files** using chunked transcription
 - Integrate **OpenAI Whisper** as an offline, API-free alternative
@@ -167,7 +167,7 @@ and it's quite difficult to find a man talking to himself with audio also
 
 ---
 
-## 📚 References
+## References
 
 - [SpeechRecognition Library Docs](https://pypi.org/project/SpeechRecognition/)
 - [ffmpeg Documentation](https://ffmpeg.org/documentation.html)
